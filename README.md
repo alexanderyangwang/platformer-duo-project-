@@ -1,2 +1,2 @@
-# platformer-duo-project-
-Platformer I made with a friend.
+# LionLobsterEmpire
+Code Repository for various projects
